@@ -1,132 +1,140 @@
-# Hand-picked study lists. Format: "## id | Title | blurb", "### Group", then one entry per line: word | hint (hint optional).
+# Hand-picked study lists, organised the way LinguiSHTIK is played: by Type demand, then by General demand.
+# Format: "## id | Title | blurb", "### Group", then one entry per line: word | hint (hint optional).
 # Run: node scraper/checkstudy.mjs  (validates every word against site/data/words.json)  then  node scraper/buildstudy.mjs
-## collective | Collective nouns | Terms of venery and group nouns that competitors rarely know. The hint says what the word is a collective of.
-### Birds
-murder | crows
-parliament | owls (or rooks)
-exaltation | larks
-charm | goldfinches
-conspiracy | ravens
-descent | woodpeckers
-mustering | storks
-siege | herons or bitterns
-wisp | snipe
-covey | quail or partridges
-bevy | quail, larks, or ladies
-gaggle | geese on the ground
-skein | geese in flight
-muster | peacocks
-rafter | turkeys
-rookery | rooks, penguins, or seals
-watch | nightingales
-tiding | magpies
-building | rooks
-fall | woodcock
-paddling | ducks on water
-kettle | hawks in flight
-dole | doves
-bouquet | pheasants
-nide | pheasants
-deceit | lapwings
-wedge | swans in flight
-cast | hawks or falcons
-asylum | loons
-brood | hens or chicks
-### Mammals
-ambush | tigers
-bloat | hippopotamuses
-cete | badgers
-clowder | cats
-crash | rhinoceroses
-dazzle | zebras
-kindle | kittens
-leap | leopards
-labor | moles
-parade | elephants
-prickle | porcupines
-romp | otters
-shrewdness | apes
-skulk | foxes
-sleuth | bears
-sloth | bears
-sounder | wild boars
-tower | giraffes
-troop | monkeys
-business | ferrets
-obstinacy | buffalo
-trip | goats
-flange | baboons
-memory | elephants
-drift | hogs
-husk | hares
-pace | asses
-span | mules
-yoke | oxen
-leash | three greyhounds, foxes, or hares
-string | ponies
-remuda | spare saddle horses
-stud | horses kept for breeding
-drove | cattle or sheep
-pride | lions
-barren | mules
-### Insects, fish and reptiles
-army | ants or frogs
-cloud | gnats or bats
-swarm | bees
-shoal | fish
-smack | jellyfish
-shiver | sharks
+## collective | Collective nouns | Short, tricky collective nouns sorted by the General demand they satisfy. The hint says what the word is a collective of.
+### Double vowel
+vaad | Jewish council
+booly | Irish herdsmen
+peep | chickens
 bloom | jellyfish
-knot | toads
-quiver | cobras
-bale | turtles
-hover | trout
-scourge | mosquitoes
-intrusion | cockroaches
-bask | crocodiles
-nest | vipers
-rhumba | rattlesnakes
-lounge | lizards
-colony | ants or bacteria
-plague | locusts
-gulp | cormorants or swallows
-### People and things
-claque | hired applauders
-coterie | a close circle of friends
-cabal | secret plotters
-caucus | party members meeting privately
-camarilla | a ruler's private advisers
-cortege | a funeral procession or retinue
-entourage | attendants of a celebrity
-retinue | attendants of an important person
-glitterati | fashionable celebrities
-literati | educated, literary people
-riffraff | disreputable people
-canaille | the rabble
-cohort | soldiers or companions
-phalanx | soldiers in dense formation
-cadre | a trained nucleus of people
-junta | a ruling military clique
-junto | a secret political faction
-conclave | cardinals choosing a pope
-synod | church officials
-sangha | the Buddhist community
-posse | deputized men
+brood | chicks or hens
+fleet | ships
+school | fish
+troop | monkeys or soldiers
+threesome
+committee
+meeting
+platoon
+rookery | rooks, penguins or seals
+camporee | Scouts
+sainthood | saints
+monkhood | monks
+peerage | peers
+### Double consonant
 coffle | slaves or animals chained together
-armada | warships
-convoy | ships or vehicles traveling together
-peloton | cyclists
-flotilla | small ships
-arsenal | weapons
-ream | paper
-sheaf | grain stalks or papers
-gamelan | an Indonesian orchestra
-peerage | nobles
-yeomanry | small landowners; volunteer cavalry
-patriciate | the patrician class
-nobility | people of noble rank
-demimonde | people on the fringe of respectable society
-## indefinite | Indefinite pronouns | Pronouns that refer to no specific person or thing. Know the oddballs, and which are singular, plural or both.
+posse
+dazzle | zebras
+gaggle | geese
+kettle | hawks
+paddle | ducks
+passel
+farrow | piglets
+waddle | penguins
+litter | pups or kittens
+warren | rabbits
+rabble
+riffraff
+canaille
+camarilla
+collegium
+commando
+flutter | butterflies
+scurry | squirrels
+squabble | seagulls
+quintette
+septette
+regatta
+ecclesia
+kehillah | Jewish community
+psammon | organisms in sand
+ennead | group of nine
+clutter | cats
+chatter | choughs
+mess | iguanas
+harras | horses
+richesse | martens
+waitstaff
+### Must contain Q
+claque
+clique
+quorum
+quiver | cobras
+squad
+queue
+bouquet | pheasants
+quartet
+quintet
+### Must contain X
+hexad | group of six
+phalanx
+sextet
+sextuplet
+oxteam | oxen
+sixsome
+synaxis
+### Must contain Z
+dozen
+zeal | zebras
+gaze | raccoons
+dazzle | zebras
+citizenry
+### Must contain J
+jury
+junta
+junto
+jirga | Afghan or Pakistani council
+majlis | council
+aljama | Jewish or Moorish community
+### Must contain K
+kahal | Jewish community
+kith
+klatch
+kinfolk
+kindred
+kindle | kittens
+skulk | foxes
+skein | geese in flight
+knot | toads
+smack | jellyfish
+yoke | oxen
+prickle | porcupines
+husk | hares
+cackle | hyenas
+kennel | dogs
+### Must contain V
+bevy | quail or larks
+covey | partridges
+divan | council of state
+conclave
+vanguard
+shiver | sharks
+hive
+drove
+convoy
+cavalcade
+caravan
+bavin | bundle of brushwood
+coven | witches
+fever | stingrays
+### Must contain W
+wisp | snipe
+wake | vultures
+watch | nightingales
+wedge | swans in flight
+twosome
+workgroup
+menfolk
+womankind
+wisdom | wombats
+clowder | cats
+tower | giraffes
+### Must contain Y
+yoke | oxen
+yeomanry
+yokelry
+gentry
+clergy
+## indefinite | Indefinite pronouns | Refer to no specific person or thing. LinguiSHTIK asks whether they are singular or plural, so know which is which.
 ### Singular
 another
 anybody
@@ -143,14 +151,14 @@ nothing
 somebody
 someone
 something
-naught | nothing (archaic)
+naught | nothing
 aught | anything
 ### Plural
 both
 many
 several
 ones
-### Singular or plural (depends on what they refer to)
+### Singular or plural
 more
 most
 none
@@ -160,34 +168,41 @@ other
 same
 little
 enough
-## personal | Personal, possessive and reflexive pronouns | Pronouns that stand for specific persons or things, including the old forms.
-### Archaic and unusual
-thee | objective form of thou
+### Must contain V
+everybody
+everyone
+everything
+several
+### Must contain Y
+anybody
+anyone
+anything
+many
+nobody
+somebody
+## pronouns | Other pronouns | Personal, possessive, reflexive, interrogative, relative and demonstrative, including the old forms.
+### Nominative and objective (old forms)
+thee | objective of thou
 thou | nominative, singular
 thine | possessive of thou
 thyself | reflexive of thou
-oneself | reflexive of one
-ourself | royal "we" reflexive
 ### Possessive (stand alone)
 hers
 ours
 theirs
 yours
 mine
-### Reflexive and intensive
+### Reflexive
 herself
 himself
 itself
 myself
+oneself
 ourselves
 themselves
 yourself
 yourselves
-### Plural
-they
-them
-their
-## wh | Interrogative and relative pronouns | Whom, whose and their -ever and -soever forms.
+### Interrogative and relative
 whom | objective case
 whose | possessive case
 what
@@ -201,49 +216,313 @@ whomsoever
 whatsoever
 whoso
 whatso
-## demonstrative | Demonstrative pronouns | Point to a specific person or thing.
+### Demonstrative
 this
 that
 these
 those
 such
-yonder | demonstrative, far away
-## auxiliary | Auxiliary and modal verbs | Helping verbs and modals, with the archaic forms that sometimes show up.
-shall
-should
-would
-could
-might
-must
-ought | modal with "to"
-dare | modal and main verb
+yonder
+### Plural
+they
+them
+their
+## auxiliary | Auxiliary and modal verbs | Helping verbs and modals, with the old forms that still count.
+### Double vowel
 need | modal and main verb
-used | as in "used to"
+been
+### Double consonant
+shall
 will
+### Must contain W
+would
 wilt | thou will
-shalt | thou shall
 wouldst | thou would
+wast | thou was
+wert | thou were
+### Must contain C / S / H
+could
+should
 couldst | thou could
 shouldst | thou should
 canst | thou can
-mayest | thou may
-mayst | thou may
-mightst | thou might
+shalt | thou shall
 hath | has
 hadst | thou had
 dost | thou do
 doth | does
-wast | thou was
-wert | thou were
-been | past participle of be
-being | present participle of be
+### Other
+might
+must
+ought | modal with "to"
+dare | modal and main verb
+used | as in "used to"
+mayest | thou may
+mayst | thou may
+mightst | thou might
+being
 have
 having
 does
 doing
 done
 were
-## linking | Linking verbs | Verbs that join a subject to its complement instead of showing action.
+## preposition | Prepositions | Short, odd prepositions sorted by General demand.
+### Double vowel
+aboon | above
+aloof
+atween | between
+between
+tween | between
+### Double consonant
+across
+barring | except for
+astraddle
+intill | into
+offshore
+opposite
+passing
+till
+unless
+less
+cross
+following
+### Must contain Q
+quatenus | as far as
+### Must contain X
+betwixt | between
+atwixt | between
+twixt | between
+except
+excepting
+next
+### Must contain Z
+chez | at the home of
+### Must contain K
+unlike
+like
+lacking
+### Must contain V
+above
+over
+save | except
+saving | except
+versus
+vice | in place of
+given
+### Must contain W
+athwart | across
+below
+toward
+towards
+withal
+within
+without
+worth
+midway
+thwart
+outwith
+wanting
+### Must contain Y
+beyond
+ayont | beyond
+forby | besides
+nearby
+syne | since
+### Other odd ones
+abaft | toward the stern
+alongside
+amid
+amidst
+amongst
+anent | concerning
+aslant
+astride
+atop
+circa | about (dates)
+concerning
+despite
+failing | in default of
+midst
+minus
+onto
+pace | with due respect to
+pending
+plus
+regarding
+respecting
+sans | without
+touching | concerning
+throughout
+underneath
+unto
+upon
+## conjunction | Conjunctions | Coordinating, subordinating and correlative conjunctions sorted by General demand.
+### Double vowel
+seeing | considering that
+### Double consonant
+still
+till
+unless
+supposing
+ossia | or else (music)
+### Must contain X
+except
+excepting
+### Must contain K
+like
+unlike
+### Must contain V
+however
+provided | on the condition that
+providing
+save
+saving
+whenever
+wherever
+whencever
+### Must contain W
+whilst | while
+whereas
+wherefore
+whenas | when
+whenso | whenever
+whether
+whereso
+howbeit | nevertheless
+without
+### Must contain Y
+directly | as soon as
+instantly | as soon as
+only
+forwhy | because
+### Other odd ones
+albeit | although
+although
+because
+lest | for fear that
+unless
+until
+though
+once
+than
+both | correlative with and
+either | correlative with or
+neither | correlative with nor
+whence | from where
+whither | to where
+sobeit | provided that
+## interjection | Interjections | Exclamations sorted by General demand. Competitors forget these count as a part of speech.
+### Double vowel
+gadzooks
+hooray
+jeepers
+jeez
+phooey
+prithee
+sheesh
+whoops
+yippee
+wahoo
+cheerio
+halloo
+oops
+shoo
+whee
+poof
+hoot
+zooks
+zounds
+### Double consonant
+ecce | behold
+golly
+hello
+hurrah
+hurray
+alleluia
+attaboy
+begorra
+dammit
+marry
+bully
+well
+yippee
+hallo
+holla
+### Must contain Q
+quotha | indeed
+### Must contain Z
+zounds
+zowie
+jeez
+shazam
+gadzooks
+zooks
+alakazam
+### Must contain J
+jeez
+jeepers
+jiggers
+jiminy
+jingo
+bejesus
+### Must contain K
+yikes
+yoicks
+crikey
+eureka
+alack
+kamerad
+hokey
+lawks
+### Must contain V
+viva
+vivat
+voila
+### Must contain W
+howdy
+wahoo
+wilco
+pshaw
+phew
+whoops
+whee
+zowie
+### Must contain Y
+ahoy
+yikes
+golly
+hooray
+yippee
+blimey
+### Other odd ones
+adieu
+alas
+amen
+avast
+bravo
+ciao
+egad
+gesundheit
+gramercy
+hallelujah
+pish
+selah
+shalom
+tush
+voila
+ahem
+argh
+bingo
+hark
+hist
+heigh
+forsooth
+tallyho
+aloha
+encore
+## verbs | Verbs | Linking verbs and irregular verbs, with the irregular forms as hints.
+### Linking
 seem
 become
 appear
@@ -257,427 +536,37 @@ look
 grow
 stay
 turn
-remains
-becomes
-## preposition | Prepositions | Words that show relationships, from the unusual to the archaic.
-aboard
-abaft | toward the stern
-alongside
-amid
-amidst
-amongst
-anent | concerning
-aslant
-astride
-athwart | across
-atop
-barring | except for
-beneath
-besides
-betwixt | between
-circa | about (dates)
-concerning
-despite
-excepting
-failing | in default of
-midst | in the middle of
-minus
-onto
-opposite
-outside
-pace | with due respect to
-pending | until
-plus
-regarding
-respecting
-sans | without
-save | except
-saving | except
-throughout
-touching | concerning
-toward
-towards
-twixt | between
-underneath
-unlike
-unto
-upon
-versus
-vice | in place of
-within
-without
-worth
-beyond
-inside
-during
-since
-until
-## conjunction | Conjunctions | Coordinating, subordinating and correlative conjunctions, including the rare ones.
-albeit | although
-although
-because
-whereas
-wherefore
-however
-howbeit | nevertheless
-lest | for fear that
-whilst | while
-whether
-unless
-until
-provided | on the condition that
-providing
-seeing | considering that
-supposing
-though
-whenever
-wherever
-whereby | by which
-whereupon | immediately after which
-whence | from where
-whither | to where
-once
-since
-than
-both | correlative with and
-either | correlative with or
-neither | correlative with nor
-directly | as soon as
-instantly | as soon as
-whenas | when
-sobeit | provided that
-except
-## interjection | Interjections | Exclamations competitors forget count as a part of speech.
-adieu
-ahoy
-alack
-alas
-amen
-avast
-bravo
-cheerio
-ciao
-crikey
-egad
-eureka
-gadzooks
-gesundheit
-golly
-gosh
-gramercy
-hallelujah
-hooray
-huzzah
-hurrah
-jeepers
-jeez
-marry
-oops
-ouch
-phooey
-pish
-prithee
-pshaw
-selah
-shalom
-sheesh
-tush
-voila
-whoa
-whoops
-wilco
-yikes
-yippee
-yoicks
-zounds
-zowie
-ahem
-argh
-bingo
-hark
-hist
-heigh
-alleluia
-forsooth
-tallyho
-aloha
-encore
-## doublevowel | Double vowels | Two of the same vowel side by side (aa, ee, ii, oo, uu). The ones that are not obvious.
-### aa
-aardvark
-bazaar
-kraal
-laager
-naan
-salaam
-baal
-maar
-advocaat
-### ii
-skiing
-shiitake
-radii
-genii
-torii
-skiis
-alii
-piing
-### uu
-vacuum
-continuum
-residuum
-muumuu
-duumvir
-triduum
-menstruum
-individuum
-### ee with a twist
-bookkeeper | three double letters
-committee | three double letters
-addressee
-appellee
-assessee
-arrowweed
-bitterroot
-### oo in unexpected places
-zoology | oo split by a syllable
-cooperate
-## nolvowel | No A, E, I, O or U | Words whose only vowel is Y, or that have none at all.
-crypt
-cyst
-glyph
-gypsy
-hymn
-lymph
-lynch
-lynx
-myrrh
-myth
-nymph
-psych
-pygmy
-rhythm
-scry
-shyly
-slyly
-dryly
-wryly
-spry
-sylph
-sync
-synth
-syzygy
-tryst
-crwth | a Welsh instrument
-xyst | a covered portico
-tymp
-skyr
-wych
-gyms
-## allvowels | All five vowels | Words containing a, e, i, o and u at least once.
-sequoia
-education
-dialogue
-facetious
-abstemious
-equation
-authorize
-automobile
-regulation
-pneumonia
-behaviour
-auctioneer
-audiogenic
-unsociable
-## q | Must contain Q | Q without a U, and Q words people overlook.
-qadi
-qaid
-qazi
-qibla
-niqab
-faqir
-faqih
-qoph
-qigong
-qintar
-qindar
-tariqa
-waqf
-qere
-qeri
-qing
-cinqfoil
-mithqal
-taqiya
-qasida
-qiyas
-zindiq
-nastaliq
-quartz
-quixotic
-quahog
-quokka
-quoin
-## x | Must contain X | X at the start, end, and in the middle of unexpected words.
-xenon
-xylem
-xerox
-xyst
-xylol
-xenial
-xeric
-xerosis
-sphinx
-larynx
-pharynx
-syrinx
-phlox
-borax
-coaxial
-sextuple
-lynx
-onyx
-oxeye
-pyxis
-exeunt
-sixfold
-vortex
-vertex
-index
-convex
-flexor
-climax
-annex
-hoax
-jinx
-minx
-## z | Must contain Z | Z, ZZ and Z-heavy words.
-pizzazz
-razzmatazz
-whizz
-jazzy
-fuzzy
-dizzy
-frizzy
-quizzed
-bizarre
-zephyr
-zygote
-zealot
-zodiac
-zucchini
-zeppelin
-zydeco
-zither
-zloty
-ritzy
-glitz
-blitz
-waltz
-spritz
-schmaltz
-chintz
-quartz
-fezzed
-mezzo
-muzzle
-nozzle
-## j | Must contain J | J at the start, middle and end.
-jinx
-jejune
-jukebox
-hajj
-fjord
-djinn
-jazz
-jumbuck
-jackal
-jocund
-jonquil
-jujitsu
-juju
-jinn
-jeopardy
-jovial
-jaunty
-jibe
-jostle
-jubilee
-jugular
-juggernaut
-conjure
-enjoy
-## k | Must contain K | K-heavy words and silent K.
-kayak
-kiosk
-khaki
-kookaburra
-knack
-knoll
-knurl
-kvetch
-kumquat
-kimono
-kiwi
-kudzu
-kebab
-kopeck
-kaput
-kerfuffle
-knickers
-bookkeeper
-## v | Must contain V (and double V) | V in odd places, and the rare VV.
-bevvy
-chivvy
-skivvy
-civvies
-savvy
-revved
-vivify
-vervet
-vavasor
-voluptuary
-vivid
-vouchsafe
-## w | Must contain W | Words with W and no vowel sounds you'd expect.
-crwth
-bowwow
-wowser
-wigwam
-awkward
-wayward
-whew
-shwa
-swarm
-twaddle
-## y | Must contain Y | Y as vowel and consonant.
-yacht
-yearly
-yclept | an archaic past participle
-ytterbium
-yttrium
-yodel
-yummy
-yuppie
-yucca
-yashmak
-## dblconsonant | Double consonants | Unusual and multi-double words.
-bookkeeper
-committee
-assessee
-addressee
-possess
-raccoon
-success
-accessory
-aggressor
-embarrass
-millennium
-occurrence
-supplement
-tattoo
-vacuum
-## irrplural | Irregular and unusual plurals | Singular nouns whose plurals do not follow the -s rule. The hint is the plural.
+### Irregular
+forsake | forsook, forsaken
+beseech | besought
+bereave | bereft
+cleave | cleft or clove
+smite | smote, smitten
+slay | slew, slain
+shrive | shrove, shriven
+abide | abode
+arise | arose, arisen
+bestride | bestrode, bestridden
+bespeak | bespoke, bespoken
+forgo | forwent, forgone
+foreswear | foreswore, foresworn
+mislay | mislaid
+overcome | overcame
+partake | partook, partaken
+rend | rent
+shear | sheared, shorn
+shrink | shrank, shrunk
+slink | slunk
+stride | strode, stridden
+strive | strove, striven
+thrive | throve or thrived
+wring | wrung
+spin | spun
+swell | swelled, swollen
+forbear | forbore, forborne
+befall | befell
+## nouns | Nouns | Irregular plurals and plural-only nouns. The hint is the plural.
+### Irregular plurals
 criterion | criteria
 phenomenon | phenomena
 stimulus | stimuli
@@ -734,7 +623,7 @@ graffito | graffiti
 libretto | libretti or librettos
 stigma | stigmata or stigmas
 schema | schemata or schemas
-## pluralonly | Plural-only nouns | Nouns that exist only in the plural form.
+### Plural-only
 scissors
 trousers
 pliers
@@ -763,38 +652,8 @@ suds
 sundries
 dues
 glasses
-## irrverb | Irregular verbs | Past forms that surprise people.
-forsake | forsook, forsaken
-beseech | besought
-bereave | bereft
-cleave | cleft or clove
-smite | smote, smitten
-slay | slew, slain
-shrive | shrove, shriven
-wreak | wrought (archaic)
-abide | abode
-arise | arose, arisen
-bestride | bestrode, bestridden
-bespeak | bespoke, bespoken
-forgo | forwent, forgone
-foreswear | foreswore, foresworn
-mislay | mislaid
-overcome | overcame
-partake | partook, partaken
-rend | rent
-shear | sheared, shorn
-shrink | shrank, shrunk
-slink | slunk
-stride | strode, stridden
-strive | strove, striven
-thrive | throve or thrived
-wring | wrung
-sunder | sundered
-spin | spun
-swell | swelled, swollen
-forbear | forbore, forborne
-befall | befell
-## irradj | Irregular adjective and adverb degrees | Positive, comparative, superlative. The hint gives the other two.
+## adjadv | Adjectives and adverbs | Irregular degrees (the hint gives comparative and superlative) and absolute adjectives that cannot be compared.
+### Irregular degrees
 good | better, best
 well | better, best
 badly | worse, worst
@@ -804,7 +663,7 @@ many | more, most
 late | later or latter, latest or last
 nigh | nigher, nighest or next
 fore | former, foremost or first
-## notcomp | Not comparable (absolute) adjectives | Adjectives with no comparative or superlative form in careful use.
+### Not comparable
 unique
 perfect
 infinite
@@ -822,3 +681,304 @@ sole
 empty
 dead
 void
+## dv | Double vowel (any type) | Two of the same vowel side by side, rarest first, then combined with other demands.
+### aa, ii and uu
+vaad
+baal
+haar
+maar
+naan
+kraal
+laager
+bazaar
+salaam
+aalii
+alii
+iiwi
+radii
+genii
+torii
+skiing
+skiis
+vacuum
+muumuu
+duumvir
+triduum
+continuum
+residuum
+### Double vowel + Q
+niqaab
+queet
+quizee
+quotee
+queest
+queem
+### Double vowel + X, Z or J
+exceed
+zoom
+zooid
+kazoo
+wazoo
+razee
+geezer
+sleazy
+boojum
+deejay
+jeer
+jeez
+majoon
+### Double vowel + K, V or W
+kloof
+kraal
+peevit
+peewit
+leeway
+levee
+cuckoo
+kookie
+wheeze
+### Double vowel + double consonant
+coffee
+toffee
+halloo
+tattoo
+yippee
+suttee
+settee
+woolly
+coolly
+lessee
+mallee
+## dc | Double consonant (any type) | Doubled consonants, then combined with Q, X, Z, J and K.
+### With Q
+quaff
+quiff
+squall
+squill
+quell
+quill
+quokka
+quagga
+quarry
+quass
+### With X
+affix
+annex
+addax
+coccyx
+excess
+suffix
+lummox
+bollix
+hallux
+efflux
+axilla
+### With Z
+buzz
+fizz
+fuzz
+jazz
+frizz
+whizz
+pizza
+mezzo
+nozzle
+dizzy
+piazza
+huzzah
+pizazz
+razzia
+### With J
+hajj
+djinn
+jammy
+jiffy
+jolly
+juggle
+jetty
+jabber
+### With K
+kvass
+kvell
+knell
+krill
+kappa
+kitty
+kibbe
+kumiss
+kaffa
+### Odd ones
+ecce
+mezzo
+quaff
+bazaar
+## rare | Must contain a rare letter (any type) | Rare letters with no easy word attached.
+### Q without U
+qadi
+qaid
+qazi
+qibla
+niqab
+faqir
+faqih
+qoph
+qigong
+qintar
+qindar
+tariqa
+waqf
+qere
+qeri
+qing
+burqa
+qasida
+qiyas
+qirsh
+qursh
+qiran
+qinah
+miqra
+qantar
+qepik
+taqiya
+cinqfoil
+mithqal
+zindiq
+nastaliq
+### X
+xyst | a covered portico
+xenon
+xylem
+xerox
+xylol
+xenial
+xeric
+xerosis
+xenia
+sphinx
+larynx
+pharynx
+syrinx
+phlox
+borax
+coaxial
+lynx
+onyx
+oxeye
+pyxis
+exeunt
+### Z
+zloty
+zouk
+zazen
+zebu
+zimb
+zonk
+zyme
+adze
+azide
+azure
+bonze
+chintz
+ditz
+glitz
+ritzy
+waltz
+spritz
+schmaltz
+quartz
+blitz
+### J
+hajj
+hajji
+jirga
+jinni
+djinn
+jehad
+jibe
+jocko
+juju
+jujube
+jinx
+jejune
+jukebox
+fjord
+jumbuck
+jocund
+jonquil
+jujitsu
+### K
+kayak
+kiosk
+khaki
+knack
+kvetch
+kumquat
+kudzu
+kebab
+kopeck
+kaput
+### V and W (hard ones)
+vivify
+vervet
+vavasor
+vouchsafe
+crwth
+bowwow
+wowser
+wigwam
+awkward
+twaddle
+## odd | Odd letter patterns | Words with no A, E, I, O or U, or with all five.
+### No A, E, I, O or U
+crypt
+cyst
+glyph
+gypsy
+hymn
+lymph
+lynch
+lynx
+myrrh
+myth
+nymph
+psych
+pygmy
+rhythm
+scry
+shyly
+slyly
+dryly
+wryly
+spry
+sylph
+sync
+synth
+syzygy
+tryst
+crwth | a Welsh instrument
+xyst | a covered portico
+tymp
+skyr
+wych
+gyms
+### All five vowels
+sequoia
+education
+dialogue
+facetious
+abstemious
+equation
+authorize
+automobile
+regulation
+pneumonia
+behaviour
+auctioneer
+audiogenic
+unsociable
+### Three double letters or more
+bookkeeper
+committee
+addressee
+assessee

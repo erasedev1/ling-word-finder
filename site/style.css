@@ -84,3 +84,12 @@ body:not(.play) #game{display:none}
 .tg.use{color:var(--neg)}
 .tg.reg{color:var(--pos)}
 #props .label:first-child{margin-top:4px}
+
+body:not(.study) #study{display:none}
+body.study aside,body.study #finder{display:none}
+body.study main{grid-template-columns:1fr}
+#studyNav{margin:12px 0}
+#study h3{margin:16px 0 8px;font-size:13px;font-weight:500;color:var(--ink2)}
+.study-words{display:flex;flex-wrap:wrap;gap:8px}
+.hint-txt{color:var(--mute);font-size:12px}
+.hint-txt.hid{display:none}

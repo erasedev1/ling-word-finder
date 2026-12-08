@@ -163,6 +163,7 @@ function fillTypes() {
 
 function setMode(m) {
   document.body.classList.toggle('play', m === 'play');
+  document.body.classList.toggle('study', m === 'study');
   document.querySelectorAll('.mode').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
   $('game').hidden = m !== 'play';
   if (m === 'play' && !G.round && $('gResult').hidden) showScreen('setup');

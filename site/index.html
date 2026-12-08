@@ -13,6 +13,7 @@
   <nav id="modes">
     <button type="button" class="mode on" data-mode="find">Word Finder</button>
     <button type="button" class="mode" data-mode="play">Play mode</button>
+    <button type="button" class="mode" data-mode="study">Study lists</button>
   </nav>
 </header>
 
@@ -123,6 +124,12 @@
 </aside>
 
 <section id="results">
+  <div id="study">
+    <p class="note">Hand-picked words that most competitors don&rsquo;t know, grouped by category. Click a word to open its dictionary entry.</p>
+    <label class="check"><input type="checkbox" id="studyHide"> Hide hints (quiz yourself)</label>
+    <div id="studyNav" class="chips"></div>
+    <div id="studyBody"></div>
+  </div>
   <div id="game" hidden>
     <div id="gSetup">
       <h2>Roll &amp; race</h2>
@@ -171,5 +178,7 @@
 </main>
 <script src="app.js"></script>
 <script src="game.js"></script>
+<script src="study-data.js"></script>
+<script src="study.js"></script>
 </body>
 </html>

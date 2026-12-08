@@ -36,6 +36,12 @@ timer (default 2:00). Type words as you find them; when time is up you see your 
 valid word you missed. It reuses the Word Finder's filtering and respects the *Dictionary rules*
 checkboxes.
 
+## Study lists
+The **Study lists** tab shows hand-picked niche words per category (collectives, pronouns, auxiliaries, prepositions,
+conjunctions, interjections, double vowels, must-contain Q/X/Z/J/K/V/W/Y, irregular plurals/verbs, and more), with hints and a
+"hide hints" quiz toggle. Edit `scraper/study.txt`, then run `node scraper/checkstudy.mjs` (every word must be in the word
+list and legal) and `node scraper/buildstudy.mjs` (writes `site/study-data.js`).
+
 ## Caveats
 - Words illegal under rule LT 22 are removed at build time: abbreviations/affixes, words whose every sense is labeled
   obsolete or slang/vulgar, and capitalized (proper-noun) headwords. Archaic words are legal and kept. A word with some

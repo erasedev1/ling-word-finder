@@ -16,9 +16,12 @@ for (const l of fs.readFileSync('data/wikt.jsonl', 'utf8').split('\n').filter(Bo
   noun.add(d.w);
   if (d.tags.includes('collective') || d.cats.includes('Collectives') || (d.g || []).some(g => GROUPGLOSS.test(g))) keep.add(d.w);
 }
+// valid collective senses that Wiktionary's tags/glosses miss (found while building the study lists)
+const ADDCOLL = new Set('tiding paddling asylum barren hover bask rhumba lounge flotilla'.split(' '));
 const j = JSON.parse(fs.readFileSync('site/data/words.json', 'utf8'));
 const ok = w => !NOTCOLL.has(w) && (keep.has(w) || (VENERY.has(w) && noun.has(w)));
 const dropped = [];
+for (const r of j.rows) if (ADDCOLL.has(r[0]) && r[1] & 1 && !(r[6] || '').split(',').includes('0')) r[6] = [...(r[6] ? r[6].split(',') : []), '0'].sort((a, b) => a - b).join(',');
 for (const r of j.rows) {
   const t = r[6] ? r[6].split(',') : [];
   if (!t.includes('0')) continue;

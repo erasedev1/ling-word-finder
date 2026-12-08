@@ -9,7 +9,12 @@ const TAGS = ['collective', 'countable', 'uncountable', 'plural-only', 'not-comp
   'plural', 'comparative', 'superlative', 'past', 'present', 'participle', 'gerund', 'third-person', 'form-of', 'alt-of', 'abbreviation',
   'obsolete', 'archaic', 'slang', 'vulgar', 'nonstandard', 'misspelling', 'dialectal'];
 const TAGIDX = Object.fromEntries(TAGS.map((t, i) => [t, i]));
-const GROUPGLOSS = /^(?:an? |the )?(?:[a-z-]+ ){0,3}?(?:group|collection|assembly|assemblage|gathering|council|committee|body|company|flock|herd|swarm|crowd|congregation|society|association|organi[sz]ation|community|band|cluster|school|pack|troop|team|crew|gang|corps|clan|tribe|brood|litter|set|array|number)\b/i;
+// A gloss counts as "a group of things" only when the group word is the head noun: "a group of X", "a ruling body", "a flock that...".
+// A group word used as a mere modifier or a loose noun ("an organic body or cell", "a set piece") must not qualify.
+const GROUPHEAD = 'group|collection|assembly|assemblage|gathering|council|committee|company|flock|herd|swarm|crowd|congregation|society|association|organi[sz]ation|community|band|cluster|school|pack|troop|team|crew|gang|corps|clan|tribe|brood|litter';
+const GROUPADJ = 'representative|ruling|governing|deliberative|legislative|administrative|advisory|official|organi[sz]ed|collective|judicial|elected|select|religious|military|political|executive|governmental|armed|corporate';
+const GROUPEND = '(?: of\\b| consisting| composed| made up| comprising| that\\b| who\\b| which\\b| formed| organi[sz]ed|[,;:.(]|$)';
+const GROUPGLOSS = new RegExp('^(?:an? |the )?(?:(?:[a-z-]+ ){0,3}?(?:' + GROUPHEAD + ')|(?:' + GROUPADJ + ')(?: [a-z-]+){0,2} body|(?:[a-z-]+ ){0,2}?(?:body|set|number|array)(?= of\\b))\\b' + GROUPEND, 'i');
 const PBIT = { noun: 1, pron: 2, verb: 4, adj: 8, adv: 16, prep: 32, conj: 64, intj: 128 };
 const WIKT = new Map();   // word -> { tags:Set, collective:boolean, groupGloss:boolean }
 if (fs.existsSync('data/wikt.jsonl')) for (const l of fs.readFileSync('data/wikt.jsonl', 'utf8').split('\n').filter(Boolean)) {

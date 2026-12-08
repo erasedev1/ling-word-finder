@@ -31,7 +31,9 @@ if (fs.existsSync('data/wikt.jsonl')) for (const l of fs.readFileSync('data/wikt
 const MWCAND = new Set(fs.existsSync('data/collective.tsv') ? fs.readFileSync('data/collective.tsv', 'utf8').split('\n').filter(Boolean).map(l => l.split('\t')[0]) : []);
 // terms of venery come from Wiktionary's own "English collective nouns" appendix / Wikipedia's animal-names list: keep them if Wiktionary has the noun
 const VENERY = new Set(fs.existsSync('scraper/venery.js') ? (fs.readFileSync('scraper/venery.js', 'utf8').split('`')[1] || '').split(/\s+/).filter(Boolean) : []);
-const COLL = new Set([...WIKT].filter(([w, o]) => o.collective || (MWCAND.has(w) && o.groupGloss) || (VENERY.has(w) && o.noun)).map(([w]) => w));
+// Reviewed by hand: nouns whose glosses merely mention a group/collection but which are not collective nouns (people/animals/things named as a unit).
+const NOTCOLL = new Set('annule attractor auxochrome clinic clone code collet empennage ethic ethnicon fasciola fasciole franchisor graph hadith homeroom homophone husting load mariachi palette patrology perception psalmody pseudocyst quadruplet realschule ringleader risorius salon scholarch schoolboy schoolgirl score stardust statistics synapsis syndrome titman vraicking withe tuft carpus fascicle grapeshot bullary chipset clade serogroup serotype archespore biochore pleurodire triradius tetragraph polyad octonary ternion quaternity mournival tagraggery book database website vocabulary hymnal cancionero nomocanon octateuch trilogy tetralogy bracketing'.split(' '));
+const COLL = new Set([...WIKT].filter(([w, o]) => !NOTCOLL.has(w) && (o.collective || (MWCAND.has(w) && o.groupGloss) || (VENERY.has(w) && o.noun))).map(([w]) => w));
 const CAND = new Set([...MWCAND, ...VENERY]);
 let collDropped = [...CAND].filter(w => !COLL.has(w)).length;
 const PRONOUNS = {
